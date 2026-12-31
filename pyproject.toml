@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lionotp-sdk"
+version = "1.0.0"
+description = "Official zero-dependency Python SDK for LionOTP — 35,000+ clean Apple iCloud email OTP & verification API (SMSBower-compatible)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["email-otp", "email-verification", "icloud", "smsbower", "openai", "chatgpt", "automation"]
+
+[project.urls]
+Homepage = "https://otp.lionbaobao.com/?ref=W9PPP9R4"
+Repository = "https://github.com/wbushihenben-design/lionotp-sdk"
+Telegram = "https://t.me/ShibaoShop_bot?start=bonus"
+
+[tool.setuptools]
+py-modules = ["lionotp"]
+package-dir = {"" = "python"}
