@@ -1,0 +1,26 @@
+{
+  "name": "lionotp-sdk",
+  "version": "1.0.0",
+  "description": "Official zero-dependency Node.js SDK for LionOTP — 35,000+ clean Apple iCloud email OTP & verification API (SMSBower-compatible)",
+  "type": "module",
+  "main": "./node/lionotp.mjs",
+  "exports": {
+    ".": "./node/lionotp.mjs"
+  },
+  "keywords": [
+    "lionotp",
+    "email-otp",
+    "email-verification",
+    "icloud",
+    "smsbower",
+    "openai",
+    "chatgpt",
+    "automation"
+  ],
+  "homepage": "https://otp.lionbaobao.com/?ref=W9PPP9R4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wbushihenben-design/lionotp-sdk.git"
+  },
+  "license": "MIT"
+}
